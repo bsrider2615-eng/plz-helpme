@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { ThemeProvider } from "@/components/theme-provider"
 import { InlineEditorProvider } from "@/contexts/inline-editor-context"
 import { SiteTitle } from "@/components/site-title"
+import { SpeedInsightsWrapper } from "@/components/speed-insights"
 import { getMetadata } from "@/lib/metadata"
 import "./globals.css"
 
@@ -79,6 +80,7 @@ export default function RootLayout({
             {children}
           </InlineEditorProvider>
         </ThemeProvider>
+        <SpeedInsightsWrapper />
       </body>
     </html>
   )
